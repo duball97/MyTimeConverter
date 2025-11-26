@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Local Time Converter",
+  "version": "1.0",
+  "description": "Converts detected times on any webpage to your local timezone.",
+  "permissions": ["scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
