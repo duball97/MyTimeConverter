@@ -94,17 +94,19 @@ function getTooltip() {
     tooltip.id = "time-converter-tooltip";
     tooltip.style.cssText = `
       position: absolute;
-      background: #333;
+      background: #10b981;
       color: white;
-      padding: 6px 10px;
-      border-radius: 4px;
-      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
       pointer-events: none;
       z-index: 10000;
       opacity: 0;
       transition: opacity 0.2s;
       white-space: nowrap;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
     `;
     document.body.appendChild(tooltip);
   }
